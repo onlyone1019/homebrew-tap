@@ -5,6 +5,8 @@ Official Homebrew tap for [LumaRoute](https://github.com/onlyone1019/LumaRoute).
 ## Install
 
 ```bash
+brew tap onlyone1019/tap
+brew trust onlyone1019/tap # Required on Homebrew 7+
 brew install --cask onlyone1019/tap/lumaroute
 ```
 
