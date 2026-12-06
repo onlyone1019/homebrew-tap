@@ -1,9 +1,9 @@
 cask "lumaroute" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.34,64"
-  sha256 arm:   "aa8c0d8d2066f7bffbe942511f197357df6ddac810d0b77abefce72594be1dcb",
-         intel: "d91065d3f43c28035fccb0d6eabac3c539ce10682a320ff25e3ee365edc8d881"
+  version "0.1.35,65"
+  sha256 arm:   "788eb6889f37a4a37b41d94e39f597c356e25a01b7d8469e9e5eec07a416aa23",
+         intel: "8d48074ecc721d748503e40fc103b6e5aab08ba710ceb77950f3f39f98b7741b"
 
   url "https://github.com/onlyone1019/LumaRoute/releases/download/v#{version.csv.first}/LumaRoute-#{version.csv.first}-build.#{version.csv.second}-macos-#{arch}.dmg"
   name "LumaRoute"
