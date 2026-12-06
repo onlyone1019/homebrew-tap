@@ -28,9 +28,7 @@ cask "lumaroute" do
 
   caveats <<~EOS
     LumaRoute is locally ad-hoc signed and not notarized by Apple.
-    If macOS blocks the first launch, allow it in:
+    If macOS blocks the first launch, verify the source and allow it in:
       System Settings -> Privacy & Security
-    Or install without quarantine:
-      brew install --cask --no-quarantine onlyone1019/tap/lumaroute
   EOS
 end
