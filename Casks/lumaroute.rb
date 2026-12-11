@@ -1,9 +1,9 @@
 cask "lumaroute" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.35,65"
-  sha256 arm:   "788eb6889f37a4a37b41d94e39f597c356e25a01b7d8469e9e5eec07a416aa23",
-         intel: "8d48074ecc721d748503e40fc103b6e5aab08ba710ceb77950f3f39f98b7741b"
+  version "0.1.40,70"
+  sha256 arm:   "e9886e29cb49aedbb711691389b9d37de55aa179e9f18db16dd9874a5602d1dc",
+         intel: "373acb215085fc1e3dc3fe6ea76b276b259104001e7dc4463c0d3b96aeb1dab2"
 
   url "https://github.com/onlyone1019/LumaRoute/releases/download/v#{version.csv.first}/LumaRoute-#{version.csv.first}-build.#{version.csv.second}-macos-#{arch}.dmg"
   name "LumaRoute"
@@ -16,7 +16,7 @@ cask "lumaroute" do
   end
 
   auto_updates true
-  depends_on macos: :sonoma
+  depends_on macos: ">= :sonoma"
 
   app "LumaRoute.app"
 
